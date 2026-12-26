@@ -31,7 +31,7 @@
 * **Issue:** Browsing to `http://site1.com` loaded a public cPanel "Default Web Site Page" instead of my local VirtualHost (`Hello from site1`).
   * **Cause:** `site1.com` is a real registered domain on the public internet. Without a local DNS override for both the root domain (`site1.com`) and the `www` subdomain (`www.site1.com`), the client machine resolved the domain via public DNS instead of routing to my VirtualBox server. Additionally, `000-default.conf` was still enabled alongside `site1.conf`.
   * **Fix:** 
-    1. Added `site1.com` and `www.site1.com` to the client's `hosts` file pointing to the VM's IP address.
+    1. Added `site1.com` and `www.site1.com` to my pc `hosts` file pointing to the VM's IP address.
     2. Disabled the default site (`sudo a2dissite 000-default.conf`), verified syntax (`sudo apache2ctl configtest`), and reloaded Apache (`sudo systemctl reload apache2`).
     3. Verified both URLs return `Hello from site1` using `curl`.
   * **Lesson Learned:** Always use reserved local TLDs (such as `.test` or `.home.arpa`) for lab environments to avoid colliding with live domains on the internet.
