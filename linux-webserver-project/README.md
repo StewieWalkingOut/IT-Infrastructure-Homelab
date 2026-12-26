@@ -51,4 +51,6 @@ less /var/log/apache2/access.log
 ```
 
 ## Verification & Proof
-...
+`screenshots/`
+![Apache Service Status](screenshots/apache-status.png)
+
