@@ -4,6 +4,16 @@ A hands-on repository documenting my practical journey into Linux system adminis
 
 ---
 
+## 🖥️ Home Server & Lab Environment
+
+To bridge the gap between isolated exercises and real-world infrastructure, I am building and maintaining a dedicated **Home Server**. Everything learned and tested in these individual labs is progressively deployed and integrated into this environment:
+
+* **Infrastructure Setup:** Running Ubuntu Server (LTS) as a headless host for self-hosted services and containerized workloads.
+* **Practical Integration:** Applying server hardening (`ufw`, SSH key authentication, Fail2ban), reverse proxying, automated backups, and monitoring directly to live internal services.
+* **Goal:** Simulate a real production-like environment to practice troubleshooting, uptime management, and infrastructure maintenance before entering the workforce.
+
+---
+
 ## 🛠️ Core Skills & Tools Practiced
 
 * **Operating Systems:** Ubuntu Server (24.04 LTS), Linux File Hierarchy, Process & Service Management (`systemd`)
@@ -38,6 +48,4 @@ Each project folder contains architecture diagrams, configuration files, verific
 ## 📫 Contact & Links
 
 * **GitHub:** [StewieWalkingOut](https://github.com)
-
-
 
