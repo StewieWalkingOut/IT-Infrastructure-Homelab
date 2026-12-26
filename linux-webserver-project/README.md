@@ -1,54 +1,77 @@
 Hands-on Apache virtual host setup on Ubuntu – config and troubleshooting.
 
-# Apache2 Web Server Setup (Ubuntu)
+# Apache2 Multi-Site Virtual Host Setup (Ubuntu)
 
-Deployment, service management, custom content configuration, and log inspection of an Apache2 (`httpd`) web server on Ubuntu, completed as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
+Deployment and configuration of a single Apache2 (`httpd`) web server hosting multiple independent websites (`site1.se` and `site2.test`) via Name-Based Virtual Hosting on Ubuntu 24.04. Built as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
 
 ## Goal
-Install and configure an Apache2 web server, verify service lifecycle controls via `systemd`, deploy custom HTML content, and inspect HTTP access logs.
+Configure one Apache2 instance listening on Port 80 to route HTTP traffic to two separate `DocumentRoot` directories based on the requested domain name, with isolated access/error logs and local DNS resolution.
+
+## How It Works (Architecture)
+Both websites share the same server IP address and Port `80`. Apache inspects the HTTP `Host` header on incoming requests and routes them to the matching Virtual Host configuration:
+
+```text
+Client Request (Port 80)
+       │
+       ├── Host: site1.com / www.site1.com   ──► site1.conf ──► /var/www/site1/index.html
+       │
+       └── Host: site2.com / www.site2.com ──► site2.conf ──► /var/www/site2/index.html
+```
 
 ## Prerequisites
-* Ubuntu Server (Local Server,VM)
+* Ubuntu 24.04 LTS (VirtualBox VM / VPS)
 * `sudo` privileges
 * Inbound HTTP traffic allowed on **Port 80**
 
 ## Repository Structure
-* `web/index.html` – Copy of the custom webpage deployed to `/var/www/html/index.html`
-* `screenshots/` – Verification screenshots of `systemctl status apache2`, live browser output, and access logs
-* `notes.md` – Detailed learning notes, Linux directory breakdown, and troubleshooting log
+* `config/` – Apache Virtual Host configurations (`site1.conf`, `site2.conf`)
+* `web/` – HTML document root files (`site1/index.html`, `site2/index.html`)
+* `screenshots/` – Verification proof of service status, HTTP routing, and logs
+* `notes.md` – Detailed learning reflections, Linux directory breakdown, and troubleshooting log
 
 ## Implementation Steps
 
-### 1. Installation & Network Verification
-Updated package lists, installed Apache2, and retrieved the server's IP address to confirm the default landing page loaded over HTTP:
+### 1. Installation & Service Verification
+Installed Apache2 and verified daemon lifecycle management via `systemd`:
 ```bash
-sudo apt update
-sudo apt install apache2
-ip a
-```
-*Verified by browsing to `http://<server-ip>`.*
-
-### 2. Service Management (`systemd`)
-Tested stopping, starting, and checking the status of the Apache background daemon (`httpd`):
-```bash
-sudo systemctl stop apache2      # Verified webpage became unreachable
-sudo systemctl start apache2     # Restored web service
-systemctl status apache2         # Confirmed active (running) state
+sudo apt update && sudo apt install -y apache2
+sudo systemctl stop apache2      # Verified downtime
+sudo systemctl start apache2     # Restored service
+systemctl status apache2         # Confirmed active (running)
 ```
 
-### 3. Configuration & Custom Content Deployment
-Inspected the main configuration file (`/etc/apache2/apache2.conf`) and the active site definition (`/etc/apache2/sites-enabled/000-default.conf`) to locate the `DocumentRoot` (`/var/www/html`).
-
-Replaced the default landing page with custom content using Vim:
+### 2. Document Roots & Permissions
+Created isolated web directories for each site and assigned ownership to the Apache service user (`www-data`):
 ```bash
-sudo vim /var/www/html/index.html
+sudo mkdir -p /var/www/site1 /var/www/site2
+sudo chown -R www-data:www-data /var/www/site1 /var/www/site2
 ```
 
-### 4. Log Inspection
-Verified incoming HTTP requests and visitor IP addresses in the Apache access logs:
+### 3. Virtual Host Configuration
+Created `site1.conf` and `site2.conf` in `/etc/apache2/sites-available/`, disabled the default site, and enabled both custom Virtual Hosts:
 ```bash
-less /var/log/apache2/access.log
+sudo a2dissite 000-default.conf
+sudo a2ensite site1.conf site2.conf
+sudo apache2ctl configtest       # Verified: Syntax OK
+sudo systemctl reload apache2
 ```
 
+### 4. Local Name Resolution (`/etc/hosts`)
+Mapped both root domains and `www` aliases locally to route traffic to the server:
+```text
+127.0.0.1   site1.com www.site1.com site2.com www.site2.com
+```
+
+## Verification & Results
+Tested both domains via `curl` to confirm isolated content routing:
+```bash
+\$ curl http://site1.com
+Hello from sajt1
+
+\$ curl http://site2.com
+Hello from site2
+```
 ## Verification & Proof
-...
+`screenshots/`
+![Apache Service Status](screenshots/apache-status.png)
+
