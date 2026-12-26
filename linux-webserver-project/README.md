@@ -59,16 +59,16 @@ sudo systemctl reload apache2
 ### 4. Local Name Resolution (`/etc/hosts`)
 Mapped both root domains and `www` aliases locally to route traffic to the server:
 ```text
-127.0.0.1   site1.se www.site1.se site2.test www.site2.test
+127.0.0.1   site1.com www.site1.com site2.com www.site2.com
 ```
 
 ## Verification & Results
 Tested both domains via `curl` to confirm isolated content routing:
 ```bash
-\$ curl http://site1.se
+\$ curl http://site1.com
 Hello from sajt1
 
-\$ curl http://site2.test
+\$ curl http://site2.com
 Hello from site2
 ```
 ## Verification & Proof
