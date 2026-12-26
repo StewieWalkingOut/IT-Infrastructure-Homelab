@@ -8,7 +8,7 @@ Deployment, service management, custom content configuration, and log inspection
 Install and configure an Apache2 web server, verify service lifecycle controls via `systemd`, deploy custom HTML content, and inspect HTTP access logs.
 
 ## Prerequisites
-* Ubuntu Server (VPS / Local Server)
+* Ubuntu Server (Local Server,VM)
 * `sudo` privileges
 * Inbound HTTP traffic allowed on **Port 80**
 
