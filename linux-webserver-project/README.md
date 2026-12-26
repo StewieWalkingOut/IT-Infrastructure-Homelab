@@ -71,7 +71,13 @@ Hello from sajt1
 \$ curl http://site2.com
 Hello from site2
 ```
+## Troubleshooting Highlights
+*(See [notes.md](notes.md) for the full troubleshooting log and Day 7 reflections).*
+
+
 ## Verification & Proof
 `screenshots/`
-![Apache Service Status](screenshots/apache-status.png)
+![Apache Service Status](screenshots/apache2-status.png)
+![Curl test results](screenshots/curl-site1site2.png)
+
 
