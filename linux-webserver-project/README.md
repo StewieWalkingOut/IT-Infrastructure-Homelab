@@ -66,7 +66,7 @@ Mapped both root domains and `www` aliases locally to route traffic to the serve
 Tested both domains via `curl` to confirm isolated content routing:
 ```bash
 \$ curl http://site1.com
-Hello from sajt1
+Hello from site1
 
 \$ curl http://site2.com
 Hello from site2
