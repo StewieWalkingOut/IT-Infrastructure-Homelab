@@ -4,7 +4,7 @@ A hands-on repository documenting my practical journey into Linux system adminis
 
 ---
 
-## 🖥️ Home Server & Lab Environment
+## 🖥️ Home Server & Lab Environment (⏳ Upcoming)
 
 To bridge the gap between isolated exercises and real-world infrastructure, I am building and maintaining a dedicated **Home Server**. Everything learned and tested in these individual labs is progressively deployed and integrated into this environment:
 
