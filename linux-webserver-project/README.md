@@ -13,9 +13,9 @@ Both websites share the same server IP address and Port `80`. Apache inspects th
 ```text
 Client Request (Port 80)
        │
-       ├── Host: site1.se / www.site1.se   ──► site1.conf ──► /var/www/site1/index.html
+       ├── Host: site1.com / www.site1.com   ──► site1.conf ──► /var/www/site1/index.html
        │
-       └── Host: site2.test / www.site2.test ──► site2.conf ──► /var/www/site2/index.html
+       └── Host: site2.com / www.site2.com ──► site2.conf ──► /var/www/site2/index.html
 ```
 
 ## Prerequisites
