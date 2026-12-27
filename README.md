@@ -1,51 +1,37 @@
-# 🐧 Linux & Infrastructure Home Lab Journey
+🖥️ IT Infrastructure & Home Lab Journey
 
-A hands-on repository documenting my practical journey into Linux system administration, networking, security, and automation. Built alongside the **Linux Upskill Challenge** as practical preparation for an upcoming B.Sc./M.Sc. in Computer Science & Engineering (*Datateknik*) and entry-level roles in IT Operations, NOC, or Technical Support.
+A hands-on portfolio documenting my practical journey into Linux & Windows System Administration, Hardware, Networking, Security, and Cloud Operations. Built as practical preparation for entry-level roles in IT Support (1st/2nd Line), NOC, or Data Center Operations ahead of my upcoming B.Sc./M.Sc. in Computer Science & Engineering (Datateknik).
 
----
+🛠 Hardware & Home Lab Environment
 
-## 🖥️ Home Server & Lab Environment (⏳ Upcoming)
+To bridge the gap between isolated exercises and real-world enterprise IT, I am repurposing a physical PC into a dedicated Home Server:
+• Hardware Assembly & Diagnostics: Full teardown, component inspection, thermal paste replacement, and BIOS/UEFI configuration (virtualization enabled).
+• Virtualization / Host OS: Running Ubuntu Server / Proxmox VE to host isolated Linux and Windows environments.
+• Enterprise Hybrid Setup: Combining Linux server administration with Windows Server (Active Directory) and cloud integration (Azure/AWS).
 
-To bridge the gap between isolated exercises and real-world infrastructure, I am building and maintaining a dedicated **Home Server**. Everything learned and tested in these individual labs is progressively deployed and integrated into this environment:
+📂 Lab Projects
 
-* **Infrastructure Setup:** Running Ubuntu Server (LTS) as a headless host for self-hosted services and containerized workloads.
-* **Practical Integration:** Applying server hardening (`ufw`, SSH key authentication, Fail2ban), reverse proxying, automated backups, and monitoring directly to live internal services.
-* **Goal:** Simulate a real production-like environment to practice troubleshooting, uptime management, and infrastructure maintenance before entering the workforce.
 
----
+Area	Project	Key Technologies	Status
+Linux & Web
+	Apache2 Multi-Site Web Server	Ubuntu, Apache2, systemd, curl	✅ Completed
+Hardware
+	PC Teardown & Home Server Build	Hardware diagnostics, BIOS, Proxmox/Ubuntu	🔄 In Progress
+Security
+	Linux Server Hardening	SSH keys, UFW, Fail2ban, IAM	⏳ Planned
+Windows / IAM
+	Active Directory & Enterprise Lab	Windows Server, AD DS, GPO, DNS/DHCP	⏳ Planned
+Containers
+	Nginx Reverse Proxy & Docker	Docker, Nginx, SSL/TLS	⏳ Planned
+Cloud
+	Cloud Infrastructure Deployment	Microsoft Azure / AWS, Linux VM	⏳ Planned
 
-## 🛠️ Core Skills & Tools Practiced
+📂 Lab ProjectsExport to Sheets
 
-* **Operating Systems:** Ubuntu Server (24.04 LTS), Linux File Hierarchy, Process & Service Management (`systemd`)
-* **Networking & Web:** Apache2 (Virtual Hosts), HTTP/HTTPS, DNS, Local Name Resolution (`/etc/hosts`), `curl`, `ss`
-* **Security & Access Control:** SSH (Key-based authentication), Users/Groups, File Permissions (`chmod`/`chown`), Firewalls (`ufw`) *(In Progress)*
-* **Automation & Version Control:** Bash Scripting, `cron`, Git & GitHub *(In Progress)*
+📈 Learning Roadmap
 
----
-
-## 📂 Lab Projects
-
-Each project folder contains architecture diagrams, configuration files, verification screenshots, and troubleshooting logs.
-
-| Project | Description | Key Technologies | Status |
-| :--- | :--- | :--- | :--- |
-| **[Apache2 Multi-Site Web Server](./linux-webserver-project)** | Configured a single Apache2 instance to route HTTP traffic to multiple independent domains using Name-Based Virtual Hosting and isolated logs. | `Ubuntu`, `Apache2`, `systemd`, `curl` | ✅ Completed |
-| **Linux Server Hardening** *(Planned)* | Securing a public-facing Linux server by disabling root SSH login, enforcing key-based auth, configuring `ufw`, and blocking brute-force attacks with Fail2ban. | `SSH`, `UFW`, `Fail2ban`, `IAM` | ⏳ Upcoming |
-| **Nginx Reverse Proxy & Docker** *(Planned)* | Deploying containerized web applications behind an Nginx reverse proxy with SSL/TLS encryption. | `Docker`, `Nginx`, `HTTPS` | ⏳ Upcoming |
-| **Automated Health Monitoring** *(Planned)* | Writing a script to monitor system resources (CPU, RAM, disk) and HTTP status codes, triggering automated service restarts and alerts. | `Bash` / `Python`, `cron` | ⏳ Upcoming |
-
----
-
-## 📈 Learning Roadmap & Progress
-
-* [x] **Phase 1: Core Linux & CLI** — Navigation, permissions, package management (`apt`), text processing (`grep`, `awk`), and service management (`systemd`).
-* [ ] **Phase 2: Networking & Security** — Port scanning, firewalls (`ufw`), SSH hardening, and log auditing (`/var/log`).
-* [ ] **Phase 3: Scripting & Automation** — Bash/Python scripting for log parsing, backups, and scheduled tasks (`cron`/`systemd` timers).
-* [ ] **Phase 4: Containers & Modern Infra** — Running multi-container setups with Docker and reverse proxying with Nginx.
-
----
-
-## 📫 Contact & Links
-
-* **GitHub:** [StewieWalkingOut](https://github.com)
-
+• [x] Phase 1: Core Linux & CLI — Navigation, permissions, apt, text processing (grep, awk), and systemd.
+• [ ] Phase 2: Hardware & Bare-Metal Setup — PC hardware disassembly/assembly, BIOS tuning, and deploying a physical home server.
+• [ ] Phase 3: Networking & Security — Firewalls (ufw), SSH hardening, DNS/DHCP, VLAN concepts, and log auditing.
+• [ ] Phase 4: Windows Server & Active Directory — Domain Controller setup, user/group management, Group Policy (GPO), and ticketing workflows (ITIL).
+• [ ] Phase 5: Containers, Automation & Cloud — Docker, Nginx reverse proxy, Bash/Python monitoring scripts, and cloud deployment (Azure/AWS).
