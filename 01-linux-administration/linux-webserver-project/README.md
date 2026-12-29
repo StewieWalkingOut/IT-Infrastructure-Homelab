@@ -100,7 +100,7 @@ During implementation, I encountered issues involving:
 * Apache default Virtual Host conflicts.
 * Local domain name resolution.
 * Apache configuration changes not taking effect until the service was reloaded.
-*(See [notes.md](notes.md) for the full troubleshooting log and Day 7 reflections).*
+(See [notes.md](notes.md) for the full troubleshooting log and Day 7 reflections).
 
 
 ## Verification & Proof
