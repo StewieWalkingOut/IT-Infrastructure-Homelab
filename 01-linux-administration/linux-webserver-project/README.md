@@ -2,7 +2,7 @@ Hands-on Apache virtual host setup on Ubuntu – config and troubleshooting.
 
 # Apache2 Multi-Site Virtual Host Setup (Ubuntu)
 
-Deployment and configuration of a single Apache2 (`httpd`) web server hosting multiple independent websites (`site1.com` and `site2.com`) via Name-Based Virtual Hosting on Ubuntu 24.04. Built as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
+Deployment and configuration of a single Apache2 (`httpd`) web server hosting multiple independent websites (`site1.test` and `site2.test`) via Name-Based Virtual Hosting on Ubuntu 24.04. Built as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
 
 ## Goal
 Configure one Apache2 instance listening on Port 80 to route HTTP traffic to two separate `DocumentRoot` directories based on the requested domain name, with isolated access/error logs and local DNS resolution.
@@ -13,9 +13,9 @@ Both websites share the same server IP address and Port `80`. Apache inspects th
 ```text
 Client Request (Port 80)
        │
-       ├── Host: site1.com / www.site1.com   ──► site1.conf ──► /var/www/site1/index.html
+       ├── Host: site1.com / www.site1.test   ──► site1.conf ──► /var/www/site1/index.html
        │
-       └── Host: site2.com / www.site2.com ──► site2.conf ──► /var/www/site2/index.html
+       └── Host: site2.com / www.site2.test ──► site2.conf ──► /var/www/site2/index.html
 ```
 
 ## Prerequisites
@@ -59,16 +59,16 @@ sudo systemctl reload apache2
 ### 4. Local Name Resolution (`/etc/hosts`)
 Mapped both root domains and `www` aliases locally to route traffic to the server:
 ```text
-192.168.0.171 site1.com www.site1.com site2.com www.site2.com
+192.168.0.171 site1.test www.site1.test site2.test www.site2.test
 ```
 
 ## Verification & Results
 Tested both domains via `curl` to confirm isolated content routing:
 ```bash
-\$ curl http://site1.com
+\$ curl http://site1.test
 Hello from site1
 
-\$ curl http://site2.com
+\$ curl http://site2.test
 Hello from site2
 ```
 
