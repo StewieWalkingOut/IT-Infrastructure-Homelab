@@ -96,11 +96,13 @@ This lab mirrors daily tasks in Junior Systems Administration, Web Hosting, and 
 
 ## Troubleshooting Highlights
 During implementation, I encountered issues involving:
+
 * Linux file permissions when editing web files.
 * Apache default Virtual Host conflicts.
 * Local domain name resolution.
 * Apache configuration changes not taking effect until the service was reloaded.
-(See [notes.md](notes.md) for the full troubleshooting log and Day 7 reflections).
+
+(See [notes.md](notes.md) for the detailed troubleshooting process and lessons learned.
 
 
 ## Verification & Proof
