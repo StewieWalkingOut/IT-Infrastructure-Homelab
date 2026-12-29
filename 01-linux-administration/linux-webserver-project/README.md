@@ -2,7 +2,7 @@ Hands-on Apache virtual host setup on Ubuntu – config and troubleshooting.
 
 # Apache2 Multi-Site Virtual Host Setup (Ubuntu)
 
-Deployment and configuration of a single Apache2 (`httpd`) web server hosting multiple independent websites (`site1.com` and `site2.test`) via Name-Based Virtual Hosting on Ubuntu 24.04. Built as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
+Deployment and configuration of a single Apache2 (`httpd`) web server hosting multiple independent websites (`site1.com` and `site2.com`) via Name-Based Virtual Hosting on Ubuntu 24.04. Built as part of Day 7 of the [Linux Upskill Challenge](https://linuxupskillchallenge.org).
 
 ## Goal
 Configure one Apache2 instance listening on Port 80 to route HTTP traffic to two separate `DocumentRoot` directories based on the requested domain name, with isolated access/error logs and local DNS resolution.
