@@ -59,7 +59,7 @@ sudo systemctl reload apache2
 ### 4. Local Name Resolution (`/etc/hosts`)
 Mapped both root domains and `www` aliases locally to route traffic to the server:
 ```text
-127.0.0.1   site1.com www.site1.com site2.com www.site2.com
+192.168.0.171 site1.com www.site1.com site2.com www.site2.com
 ```
 
 ## Verification & Results
