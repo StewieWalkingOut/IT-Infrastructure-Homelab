@@ -36,3 +36,12 @@
     3. Verified both URLs return `Hello from site1` using `curl`.
   * **Lesson Learned:** Always use reserved local TLDs (such as `.test` or `.home.arpa`) for lab environments to avoid colliding with live domains on the internet.
 
+- **Issue:** Both `site1.test` and `site2.test` loaded the content from site1 after updating the Virtual Host configurations.
+  - **Investigation:** Both domains resolved to the Ubuntu server's LAN IP, so local name resolution was working. The issue appeared to be related to Apache not yet using the updated Virtual Host configuration.
+  - **Fix:**
+    1. Validated the Apache configuration using `sudo apache2ctl configtest`.
+    2. Confirmed that the configuration syntax was valid (`Syntax OK`).
+    3. Reloaded Apache using `sudo systemctl reload apache2`.
+    4. Tested both domains again from Windows.
+  - **Result:** Both domains correctly displayed their respective website content.
+  - **Lesson Learned:** Editing an Apache configuration file does not automatically make Apache use the changes. After modifying configuration files, validate the syntax and reload the service to apply the updated configuration.
