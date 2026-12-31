@@ -1,5 +1,7 @@
 # 🖥️ IT Infrastructure & Home Lab Journey
 
+
+
 A hands-on portfolio documenting my practical journey into Linux & Windows System Administration, Hardware, Networking, Security, and Cloud Operations. Built as practical preparation for entry-level roles in IT Support (1st/2nd Line), NOC, or Data Center Operations ahead of my upcoming B.Sc./M.Sc. in Computer Science & Engineering (Datateknik).
 
 ## 🛠 Hardware & Home Lab Environment
