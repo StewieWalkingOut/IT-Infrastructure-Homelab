@@ -1,0 +1,10 @@
+02-windows-client-support/
+│
+├── windows-11-basics/
+├── user-and-account-management/
+├── windows-services/
+├── event-viewer/
+├── device-manager/
+├── disk-management/
+├── windows-networking/
+└── troubleshooting-cases/

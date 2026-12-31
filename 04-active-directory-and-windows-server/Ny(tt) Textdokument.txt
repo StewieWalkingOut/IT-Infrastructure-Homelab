@@ -1,0 +1,10 @@
+04-active-directory-and-windows-server/
+│
+├── windows-server-installation/
+├── active-directory/
+├── users-and-groups/
+├── organizational-units/
+├── group-policy/
+├── dns-and-dhcp/
+├── shared-folders-and-permissions/
+└── troubleshooting-cases/

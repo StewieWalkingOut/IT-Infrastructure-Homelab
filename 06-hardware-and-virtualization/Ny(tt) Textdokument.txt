@@ -1,0 +1,8 @@
+06-hardware-and-virtualization/
+│
+├── hardware-inventory.md
+├── pc-disassembly-and-assembly.md
+├── bios-and-uefi.md
+├── hardware-diagnostics.md
+├── proxmox-installation/
+└── virtual-machines/

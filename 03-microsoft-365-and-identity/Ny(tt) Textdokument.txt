@@ -1,0 +1,9 @@
+03-microsoft-365-and-identity/
+│
+├── microsoft-365-basics.md
+├── exchange-online/
+├── teams-support/
+├── sharepoint-and-onedrive/
+├── entra-id/
+├── mfa/
+└── intune-basics/
