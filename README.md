@@ -1,5 +1,7 @@
 # IT Infrastructure & Helpdesk Lab
 
+www.linkedin.com/in/mehrdad-int2727
+
 A hands-on learning portfolio focused on preparing for entry-level IT Support, Helpdesk, Service Desk, and Junior IT Technician roles in Sweden.
 
 This repository documents practical exercises, troubleshooting scenarios, and infrastructure projects covering:
