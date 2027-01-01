@@ -61,7 +61,7 @@ A documented agreement between service provider and customer covering:
 |--------|-----|
 | ITIL 4 Change Enablement Practice Guide (official PDF) | [link](https://s3.amazonaws.com/thinkific/file_uploads/381835/attachments/491/75a/635/Change-enablement.pdf) |
 | AWS Well-Architected – Change Enablement in ITIL 4 | [link](https://docs.aws.amazon.com/wellarchitected/latest/change-enablement-in-the-cloud/change-enablement-in-itil4.html) |
-| IT Process Wiki – Service Level Management | [link]([https://wiki.en.it-processmaps.com/index.php/Service_Level_Management](https://web.archive.org/web/20261122151427/https://wiki.en.it-processmaps.com/index.php/Main_Page)) |
+| IT Process Wiki – Service Level Management | [link](https://web.archive.org/web/20261122151427/https://wiki.en.it-processmaps.com/index.php/Main_Page) |
 | YaSM Service Management Wiki | [link](https://yasm.com/wiki/en/index.php/Service_Level_Management) |
 | The Knowledge Academy – Priority Matrix | [link](https://www.theknowledgeacademy.com/blog/incident-priority-matrix/) |
 | Matrix42 – ITIL 4 Incident Management | [link](https://www.matrix42.com/en/incident-management) |
